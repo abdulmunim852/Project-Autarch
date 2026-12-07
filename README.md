@@ -1,10 +1,16 @@
-# Autarch — Governed Renewal Workspace
+# Autarch — Secure Agent Execution Orchestration
 
-Autarch is a role-based workspace for preparing customer renewals and reviewing
-AI-assisted actions. Sales operators prepare offers, approvers review the exact
-customer messages before authorizing them, and admins configure and monitor the
-workspace. The React and TypeScript frontend is backed by the FastAPI security
-pipeline described below.
+Autarch is an MVP research prototype for studying middleware-based execution
+orchestration and governance for enterprise AI agents, including agents backed
+by self-hosted, open-source language models. The agent proposes actions; a
+control layer mediates them against identity, authorization, tenant scope, and
+business policy, can pause consequential actions for human approval, and records
+decisions and resulting effects. The prototype brings together runtime policy
+enforcement, identity and delegation, tenant isolation, approval and audit,
+workflow evaluation, memory provenance and revocation, and infrastructure
+controls. Its bounded renewal demo uses synthetic data and mock business tools.
+These are candidate mechanisms for investigation: their effectiveness has not
+been established by experimental results.
 
 ## The 7 layers (as implemented here)
 
